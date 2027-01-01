@@ -1,0 +1,2 @@
+# Grant items to the player if they have the appropriate tag
+execute if entity @s[tag=calib] run give @s[tag=calib] bundle[item_name={"text":"Testing Bundle","color":"yellow"},lore=[{"text":"Renewable Calcite","color":"dark_purple","italic":true}],rarity="epic",custom_data={calib:1b},bundle_contents=[{id:"minecraft:furnace",count:1},{id:"minecraft:dripstone_block",count:1},{id:"minecraft:stick",count:2}]] 1
